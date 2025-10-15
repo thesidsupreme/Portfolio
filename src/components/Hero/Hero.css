@@ -1,0 +1,109 @@
+.hero-img{
+    height: 250px;
+    border-radius: 400px;
+    margin-top: 40px;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+
+}
+
+.hero h1{
+    text-align: center;
+    width: 60%;
+    font-size: 55px;
+    font-weight: 600;
+}
+
+.hero h1 span{
+    background: linear-gradient(90deg, #B923F1 0%, #2C82FF 100%);
+    background-clip: text;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p{
+    width: 60%;
+    text-align: center;
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.hero-action{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+.hero-connect{
+    padding: 16px 28px;
+    border-radius: 100px;
+    background: linear-gradient(90deg, #B923F1 -5.09%, #2C82FF 106.28%);
+    cursor: pointer;
+    border: 2px solid transparent;
+    
+}
+
+.hero-resume{
+    padding: 16px 50px;
+    border-radius: 50px;
+    border: 2px solid white;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: Outfit;
+
+    background-color: #161513;
+    cursor: pointer;
+
+}
+
+.hero-connect:hover{
+    border: 2px solid white;
+}
+
+.hero-resume:hover{
+    border-color:#B923F1 ;
+}
+
+
+@media(max-width:768px){
+    .hero img{
+        margin-top: 110px;
+        width: 260px;
+
+    }
+
+    .hero h1{
+        margin-top: 0px;
+        width: 90%;
+        font-size: 30px;
+    }
+
+    .hero p{
+        width: 60%;
+        font-size: 13px;
+        line-height: 10px;
+        margin: 0px 0px;
+    }
+    .hero-action{
+        gap: 12px;
+        font-size: 16px;
+        font-weight: 500;
+        margin-bottom: 30px;
+    }
+    .hero-connect{
+        padding: 20px 20px;
+        border-radius: 40px;
+
+    }
+    .hero-resume{
+        padding: 20px 50px;
+        border-radius: 40px;
+    }
+}
